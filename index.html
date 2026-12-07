@@ -16,15 +16,8 @@
 
   <link rel="stylesheet" type="text/css" href="assets/css/theme.css">
   <script src="assets/js/theme.js"></script>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KCTXWYMM96"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-  
-    gtag('config', 'G-KCTXWYMM96');
-  </script>
+  <!-- Google Analytics 4 (only after cookie consent) -->
+  <script src="assets/js/analytics.js"></script>
 </head>
 
 <body class="theme-blue">
@@ -1247,36 +1240,6 @@
   <script src="assets/vendor/isotope/isotope.pkgd.min.js"></script>
 
   <script src="assets/js/topbar-virtual.js"></script>
-
-  <script type="module">
-
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.19.1/firebase-app.js";
-
-    import { getAnalytics } from "https://www.gstatic.com/firebasejs/9.19.1/firebase-analytics.js";
-
-    const firebaseConfig = {
-
-      apiKey: "AIzaSyCJOS3SHjRCG2IILpcYDASLXpyxRIK29Hg",
-
-      authDomain: "portfolioaloarte.firebaseapp.com",
-
-      projectId: "portfolioaloarte",
-
-      storageBucket: "portfolioaloarte.appspot.com",
-
-      messagingSenderId: "771844294216",
-
-      appId: "1:771844294216:web:0a78338bdb6eec5d7eba7d",
-
-      measurementId: "G-KCTXWYMM96"
-
-    };
-
-    const app = initializeApp(firebaseConfig);
-
-    const analytics = getAnalytics(app);
-
-  </script>
 
   <script>
     // Close the mobile menu after choosing a section

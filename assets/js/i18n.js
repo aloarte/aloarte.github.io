@@ -128,7 +128,11 @@
       "tech-explorer-title": "Todas las tecnologías de este portfolio",
       "tech-explorer-hint": "Haz clic en una o varias para resaltar dónde las he usado en mi experiencia y mis proyectos.",
       "read-my-bachelor-s-thesis": "Ver mi Trabajo de Fin de Grado",
-      "unpublished-on-google-play": "Ya no está en Google Play Store"
+      "unpublished-on-google-play": "Ya no está en Google Play Store",
+      "cookie-notice-text": "Uso cookies de Google Analytics para saber cómo se utiliza esta web. Solo se activan si las aceptas.",
+      "cookie-accept": "Aceptar",
+      "cookie-reject": "Rechazar",
+      "cookie-settings": "Configurar cookies"
   };
 
   var DICTIONARIES = { es: ES };
@@ -293,6 +297,11 @@
       }
     });
   }
+
+  // Lets other scripts translate elements they add later (e.g. the cookie banner)
+  window.portfolioI18n = {
+    refresh: function () { apply(currentLang); }
+  };
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
