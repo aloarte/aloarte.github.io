@@ -910,12 +910,10 @@ text-xs {
 }
 
 .featured-label {
-  font-size: .75rem;
-  font-weight: 600;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: #8a949c;
-  margin-bottom: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #212529;
+  margin-bottom: 2px;
 }
 
 .featured-card p {
@@ -933,4 +931,66 @@ text-xs {
 .featured-buttons .btn {
   margin: 0;
   padding: 8px 20px;
+}
+
+/* Language switch (EN / ES) */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, .45);
+}
+
+.lang-switch button {
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, .75);
+  font-size: .8rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 6px 10px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease;
+}
+
+.lang-switch button:hover {
+  color: #fff;
+}
+
+.lang-switch button.active {
+  background-color: #0b8ed4;
+  color: #fff;
+}
+
+.lang-switch button:focus {
+  outline: none;
+}
+
+.lang-switch button:focus-visible {
+  box-shadow: 0 0 0 2px #fff;
+}
+
+.page-home .navbar .lang-item {
+  display: flex;
+  align-items: center;
+  margin-left: 16px;
+}
+
+.gray-background {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (max-width: 991px) {
+  .page-home .navbar .lang-item {
+    margin-left: 0;
+    margin-top: 14px;
+  }
+}
+
+.gray-background .navbar-nav {
+  margin-left: 0 !important;
 }

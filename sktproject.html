@@ -39,53 +39,54 @@
   <div class="gray-background">
     <ul class="navbar-nav ml-auto">
       <li class="item-back nav-item ">
-        <a href="index.html#portfolio" id="back-link" class="nav-link item-back-content"><span class="ti-arrow-left"></span> <span id="back-label">Back to home</span></a>
+        <a href="index.html#portfolio" id="back-link" class="nav-link item-back-content"><span class="ti-arrow-left"></span> <span data-i18n="back-to-home" id="back-label">Back to home</span></a>
       </li>
     </ul>
+    <div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="es">ES</button></div>
   </div>
 
   <!-- Portfolio page -->
   <div class="vg-page page-portfolio" id="portfolio">
-    <h1 class="bottom-space text-center">The Skintker project</h1>
+    <h1 data-i18n="the-skintker-project" class="bottom-space text-center">The Skintker project</h1>
 
       <div class="container">
 
           <img id="descr-img" src="assets/img/work/logo.png" alt="Skintker application image">
           <p></p>
 
-          <p>In January 2022 I started developing my biggest project yet called <b>Skintker</b>. The idea of the project was to allow any user to track different data of their days in order to track skin problems and what might be the cause of them. </p>               
-          <p>As I was developing the main features, more ideas came up: storing the data not only in the local <b>Room</b> database but also in a backend, setting up a reminder to push a notification to the user to remind them to use the app or building some statistics about the data. </p> 
-          <p>Finally, I implemented the above features. I started using <b>Firebase</b> for the authentication and for the backend part, but I found that I needed more control. That's where the second part of the journey began: building my first backend to expose an API. </p> 
-          <p>In January 2023, a year after when I started this project, I began the development of the API. Creating the API was affordable, but the most difficult part was deploying the solution. For this, I invested many hours in learning about <b>Docker</b>, setting up a machine, buying a domain and doing my best to create a useful and secure solution. </p> 
+          <p data-i18n="in-january-2022-i-started-developing">In January 2022 I started developing my biggest project yet called <b>Skintker</b>. The idea of the project was to allow any user to track different data of their days in order to track skin problems and what might be the cause of them. </p>               
+          <p data-i18n="as-i-was-developing-the-main">As I was developing the main features, more ideas came up: storing the data not only in the local <b>Room</b> database but also in a backend, setting up a reminder to push a notification to the user to remind them to use the app or building some statistics about the data. </p> 
+          <p data-i18n="finally-i-implemented-the-above-features">Finally, I implemented the above features. I started using <b>Firebase</b> for the authentication and for the backend part, but I found that I needed more control. That's where the second part of the journey began: building my first backend to expose an API. </p> 
+          <p data-i18n="in-january-2023-a-year-after">In January 2023, a year after when I started this project, I began the development of the API. Creating the API was affordable, but the most difficult part was deploying the solution. For this, I invested many hours in learning about <b>Docker</b>, setting up a machine, buying a domain and doing my best to create a useful and secure solution. </p> 
           
-          <h4>Skintker Android application</h4>
-          <p>One of the objectives to build this project was also to practice in a project fully built in <b>Jetpack-Compose</b>, so that's what I did. I used <b>Kotlin</b> with <b>Koin</b> as the dependency injection framework and the views were built 100% in <b>Jetpack-Compose</b>. I followed an <b>MVVM</b> architecture, and it were also important to me to have a lot of <b>Unit Testing</b> along the application.</p>
+          <h4 data-i18n="skintker-android-application">Skintker Android application</h4>
+          <p data-i18n="one-of-the-objectives-to-build">One of the objectives to build this project was also to practice in a project fully built in <b>Jetpack-Compose</b>, so that's what I did. I used <b>Kotlin</b> with <b>Koin</b> as the dependency injection framework and the views were built 100% in <b>Jetpack-Compose</b>. I followed an <b>MVVM</b> architecture, and it were also important to me to have a lot of <b>Unit Testing</b> along the application.</p>
         
-          <p>The application communicates with the API, and it allows the user to do the following actions:</p>
+          <p data-i18n="the-application-communicates-with-the-api">The application communicates with the API, and it allows the user to do the following actions:</p>
           <ul>
-            <li>OAuth with Google Account.</li>
-            <li>Save the reported logs on a local database and in the remote API.</li>
-            <li>Create reminders to display a notification at a certain hour.</li>
-            <li>Receive statistics about the data.</li>
+            <li data-i18n="oauth-with-google-account">OAuth with Google Account.</li>
+            <li data-i18n="save-the-reported-logs-on-a">Save the reported logs on a local database and in the remote API.</li>
+            <li data-i18n="create-reminders-to-display-a-notification">Create reminders to display a notification at a certain hour.</li>
+            <li data-i18n="receive-statistics-about-the-data">Receive statistics about the data.</li>
           </ul>
           <p></p>
           <!--<a href="https://play.google.com/store/apps/details?id=com.p4r4d0x.skintker" class="btn btn-theme-outline btn-icon-link"><svg class="btn-icon" viewBox="0 0 28.99 31.99" aria-hidden="true"><path fill="currentColor" d="M13.54 15.28.12 29.34a3.66 3.66 0 0 0 5.33 2.16l15.1-8.6Z"/><path fill="currentColor" d="m27.11 12.89-6.53-3.74-7.35 6.45 7.38 7.28 6.48-3.7a3.54 3.54 0 0 0 1.5-4.79 3.62 3.62 0 0 0-1.5-1.5z"/><path fill="currentColor" d="M.12 2.66a3.57 3.57 0 0 0-.12.92v24.84a3.57 3.57 0 0 0 .12.92L14 15.64Z"/><path fill="currentColor" d="m13.64 16 6.94-6.85L5.5.51A3.73 3.73 0 0 0 3.63 0 3.64 3.64 0 0 0 .12 2.65Z"/></svg><span>Download from Play Store</span></a>-->
-          <a href="https://github.com/aloarte/Skintker" class="btn btn-theme-outline btn-icon-link"><span class="ti-github btn-icon"></span><span>Project on Github</span></a>
+          <a href="https://github.com/aloarte/Skintker" class="btn btn-theme-outline btn-icon-link"><span class="ti-github btn-icon"></span><span data-i18n="project-on-github">Project on Github</span></a>
         
           <p></p>
 
           <h4>Skintkvault API</h4>
-          <p>The development of the backend was done with <b>Kotlin</b>, using the <b>Ktor</b> framework. It was my first backend solution and the idea of the API is to expose different methods to add, edit, delete and list the reports of each user. The backend communicates with <b>Firebase</b> to validate the user that is performing the operations and its token, so it's intenteded to be used only along with the application.</p>
-          <p>When sufficient data is available, the application can fetch statistics derived from backend calculations. Additionally, users have the option to erase their data.</p>
-          <p>In terms of deployment, I used <b>Docker</b> to build different containers: Skintkvault application, Postgres database and Nginx.</p>
+          <p data-i18n="the-development-of-the-backend-was">The development of the backend was done with <b>Kotlin</b>, using the <b>Ktor</b> framework. It was my first backend solution and the idea of the API is to expose different methods to add, edit, delete and list the reports of each user. The backend communicates with <b>Firebase</b> to validate the user that is performing the operations and its token, so it's intenteded to be used only along with the application.</p>
+          <p data-i18n="when-sufficient-data-is-available-the">When sufficient data is available, the application can fetch statistics derived from backend calculations. Additionally, users have the option to erase their data.</p>
+          <p data-i18n="in-terms-of-deployment-i-used">In terms of deployment, I used <b>Docker</b> to build different containers: Skintkvault application, Postgres database and Nginx.</p>
           <p></p>
-          <a href="https://github.com/aloarte/skintkvault" class="btn btn-theme-outline btn-icon-link"><span class="ti-github btn-icon"></span><span>Project on Github</span></a>
+          <a href="https://github.com/aloarte/skintkvault" class="btn btn-theme-outline btn-icon-link"><span class="ti-github btn-icon"></span><span data-i18n="project-on-github">Project on Github</span></a>
           
           <p></p>
 
-          <h4>Current status</h4>
-          <p>The Skintker android application and the Skintkvault API were deployed in production for more than a year. As they were part of my own learning process and keeping in production had an economy impact I dediced to <b>shut down both projects in production</b>.</p>
-          <p>As a result, the application also can't be found on playstore. In the future I may reconsider its production publishing again.</p>
+          <h4 data-i18n="current-status">Current status</h4>
+          <p data-i18n="the-skintker-android-application-and-the">The Skintker android application and the Skintkvault API were deployed in production for more than a year. As they were part of my own learning process and keeping in production had an economy impact I dediced to <b>shut down both projects in production</b>.</p>
+          <p data-i18n="as-a-result-the-application-also">As a result, the application also can't be found on playstore. In the future I may reconsider its production publishing again.</p>
           <p></p>
           
       </div>
@@ -101,15 +102,15 @@
       <div class="row">
         <div class="col-lg-4 py-3">
           <div class="footer-info">
-            <p>Where to find me</p>
+            <p data-i18n="where-to-find-me">Where to find me</p>
             <hr class="divider">
-            <p class="fs-large fg-white">Ciudad Real, Spain</p>
-            <p class="fs-large fg-white">Working remotely</p>
+            <p data-i18n="ciudad-real-spain" class="fs-large fg-white">Ciudad Real, Spain</p>
+            <p data-i18n="working-remotely" class="fs-large fg-white">Working remotely</p>
           </div>
         </div>
         <div class="col-md-6 col-lg-3 py-3">
           <div class="float-lg-right">
-            <p>Follow me</p>
+            <p data-i18n="follow-me">Follow me</p>
             <hr class="divider">
             <ul class="list-unstyled">
               <li><a href="https://github.com/aloarte">Github</a></li>
@@ -119,7 +120,7 @@
         </div>
         <div class="col-md-6 col-lg-3 py-3">
           <div class="float-lg-right">
-            <p>Contact me</p>
+            <p data-i18n="contact-me">Contact me</p>
             <hr class="divider">
             <ul class="list-unstyled">
               <li>aloarter.dev@gmail.com</li>
@@ -156,10 +157,14 @@
       var from = new URLSearchParams(window.location.search).get("from");
       if (from === "playstore") {
         document.getElementById("back-link").href = "playstore.html#skintker";
-        document.getElementById("back-label").textContent = "Back to my apps";
+        var label = document.getElementById("back-label");
+        label.textContent = "Back to my apps";
+        label.setAttribute("data-i18n", "back-to-my-apps");
       }
     })();
   </script>
+
+  <script src="assets/js/i18n.js"></script>
 
 </body>
 
