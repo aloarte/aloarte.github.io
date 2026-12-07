@@ -48,7 +48,7 @@
   <!-- Apps on Google Play page -->
   <div class="vg-page page-playstore" id="playstore">
     <div class="container">
-      <div class="playstore-hero text-center wow fadeInUp">
+      <div class="playstore-hero text-center">
         <img class="playstore-hero-logo" src="assets/img/logos/googleplay_logo.svg" alt="Google Play">
         <h1>My apps on Google Play</h1>
         <p class="playstore-hero-sub">Personal projects I've taken all the way from an idea to production: designed, built, tested and released on the Google Play Store.</p>
@@ -61,12 +61,12 @@
 
       <section class="app-showcase" id="grey-hunter">
         <div class="row align-items-center">
-          <div class="col-lg-6 wow fadeInLeft">
+          <div class="col-lg-6">
             <div class="app-media">
               <img src="assets/img/work/grey-hunter.png" alt="Grey Hunter screenshots">
             </div>
           </div>
-          <div class="col-lg-6 wow fadeInUp">
+          <div class="col-lg-6">
             <div class="app-badges"><span class="app-status app-status-live"><span class="dot"></span>On Google Play</span></div>
             <h2 class="app-name">Grey Hunter <span class="app-year">2026</span></h2>
             <p class="app-tagline">Organize your painting projects. Leave no army grey.</p>
@@ -79,12 +79,12 @@
       </section>
       <section class="app-showcase" id="hegemony">
         <div class="row align-items-center flex-lg-row-reverse">
-          <div class="col-lg-6 wow fadeInRight">
+          <div class="col-lg-6">
             <div class="app-media">
               <img src="assets/img/work/hegemony.png" alt="Hegemony Taxes screenshots">
             </div>
           </div>
-          <div class="col-lg-6 wow fadeInUp">
+          <div class="col-lg-6">
             <div class="app-badges"><span class="app-status app-status-live"><span class="dot"></span>On Google Play</span><span class="app-status app-status-dl"><span class="ti-download"></span>1K+ downloads</span></div>
             <h2 class="app-name">Hegemony Taxes <span class="app-year">2023</span></h2>
             <p class="app-tagline">A companion app for the Hegemony board game.</p>
@@ -97,12 +97,12 @@
       </section>
       <section class="app-showcase" id="skintker">
         <div class="row align-items-center">
-          <div class="col-lg-6 wow fadeInLeft">
+          <div class="col-lg-6">
             <div class="app-media">
               <img src="assets/img/work/skintker.png" alt="Skintker screenshots">
             </div>
           </div>
-          <div class="col-lg-6 wow fadeInUp">
+          <div class="col-lg-6">
             <div class="app-badges"><span class="app-status app-status-off"><span class="dot"></span>No longer on Google Play</span></div>
             <h2 class="app-name">Skintker <span class="app-year">2022</span></h2>
             <p class="app-tagline">Track your everyday routine to find those skin issues.</p>
@@ -116,12 +116,12 @@
       </section>
       <section class="app-showcase" id="hollow-minds">
         <div class="row align-items-center flex-lg-row-reverse">
-          <div class="col-lg-6 wow fadeInRight">
+          <div class="col-lg-6">
             <div class="app-media">
               <img src="assets/img/work/hollow-minds.png" alt="Hollow Minds screenshots">
             </div>
           </div>
-          <div class="col-lg-6 wow fadeInUp">
+          <div class="col-lg-6">
             <div class="app-badges"><span class="app-status app-status-off"><span class="dot"></span>No longer on Google Play</span></div>
             <h2 class="app-name">Hollow Minds <span class="app-year">2022</span></h2>
             <p class="app-tagline">A memory game inspired by the world of Hollow Knight.</p>
@@ -192,6 +192,17 @@
   <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
 
   <script src="assets/js/topbar-virtual.js"></script>
+
+  <script>
+    // Go back to the page this one was opened from (home by default)
+    (function () {
+      var from = new URLSearchParams(window.location.search).get("from");
+      if (from === "playstore") {
+        document.getElementById("back-link").href = "playstore.html#skintker";
+        document.getElementById("back-label").textContent = "Back to my apps";
+      }
+    })();
+  </script>
 
 </body>
 
