@@ -1,0 +1,217 @@
+/* =====================================================================
+ * Light / dark theme
+ * The theme is set by assets/js/theme.js as <html data-theme="light|dark">.
+ * Light mode is the original design; this file adds the theme toggle
+ * button and the dark mode overrides.
+ * ===================================================================== */
+
+/* ---------- Theme toggle button (sun / moon) ---------- */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-left: 10px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, .45);
+  border-radius: 50%;
+  background: transparent;
+  color: rgba(255, 255, 255, .85);
+  cursor: pointer;
+  transition: color .2s ease, border-color .2s ease;
+}
+
+.theme-toggle:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, .8);
+}
+
+.theme-toggle:focus {
+  outline: none;
+}
+
+.theme-toggle:focus-visible {
+  box-shadow: 0 0 0 2px #fff;
+}
+
+.theme-toggle svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Light mode shows the moon (switch to dark), dark mode shows the sun */
+.theme-toggle .icon-sun,
+[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+/* Controls on the right of the top bar of the inner pages */
+.bar-controls {
+  display: flex;
+  align-items: center;
+}
+
+/* ---------- Dark mode ---------- */
+[data-theme="dark"] {
+  --dm-bg: #121417;
+  --dm-surface: #1b1e23;
+  --dm-surface-2: #23272e;
+  --dm-border: rgba(255, 255, 255, .1);
+  --dm-text: #e3e6ea;
+  --dm-muted: #a2a9b1;
+  --dm-link: #4fb3ea;
+  color-scheme: dark;
+}
+
+[data-theme="dark"] body {
+  background-color: var(--dm-bg);
+  color: var(--dm-text);
+}
+
+/* Page sections */
+[data-theme="dark"] .page-about,
+[data-theme="dark"] .page-service,
+[data-theme="dark"] .vg-page:not(.page-home) {
+  background-color: var(--dm-bg);
+}
+
+[data-theme="dark"] .vg-page a:not(.btn):not(.nav-link) {
+  color: var(--dm-link);
+}
+
+[data-theme="dark"] .text-muted {
+  color: var(--dm-muted) !important;
+}
+
+[data-theme="dark"] hr {
+  border-top-color: var(--dm-border);
+}
+
+/* Cards */
+[data-theme="dark"] .card,
+[data-theme="dark"] .project-card {
+  background-color: var(--dm-surface);
+  border-color: var(--dm-border);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35);
+}
+
+[data-theme="dark"] .project-title,
+[data-theme="dark"] .project-year,
+[data-theme="dark"] .project-description,
+[data-theme="dark"] .featured-label {
+  color: var(--dm-text);
+}
+
+[data-theme="dark"] .featured-media {
+  background-color: var(--dm-surface-2);
+}
+
+[data-theme="dark"] .featured-media-play {
+  background: linear-gradient(135deg, #1d2a36 0%, #1b1e23 60%, #1c2a20 100%);
+}
+
+/* Technical skills */
+[data-theme="dark"] .iconic {
+  color: var(--dm-text);
+}
+
+[data-theme="dark"] .tech-explorer-hint {
+  color: var(--dm-muted);
+}
+
+[data-theme="dark"] .bg-technology.tech-highlight {
+  background-color: #04527d !important;
+  box-shadow: 0 0 0 2px rgba(79, 179, 234, .45);
+}
+
+/* Career timeline */
+[data-theme="dark"] .timeline::before,
+[data-theme="dark"] .timeline-no-highlight::before {
+  background-color: #2e333a;
+}
+
+[data-theme="dark"] .timeline li::before,
+[data-theme="dark"] .timeline-no-highlight li::before {
+  border-color: var(--dm-bg);
+}
+
+[data-theme="dark"] .timeline li .details,
+[data-theme="dark"] .timeline-no-highlight li .details {
+  background-color: var(--dm-surface);
+}
+
+/* Portfolio filters (not selected) */
+[data-theme="dark"] .filterable-button .btn:not(.selected) {
+  color: var(--dm-muted);
+  box-shadow: 0 0 0 2px #5b626b;
+}
+
+[data-theme="dark"] .filterable-button .btn:not(.selected):hover {
+  background-color: #5b626b;
+  color: #fff;
+}
+
+/* ---------- Apps on Google Play page ---------- */
+[data-theme="dark"] .playstore-hero-sub,
+[data-theme="dark"] .playstore-stats .stat-label {
+  color: var(--dm-muted);
+}
+
+[data-theme="dark"] .playstore-stats .stat {
+  background: var(--dm-surface);
+  border-color: var(--dm-border);
+}
+
+[data-theme="dark"] .app-showcase {
+  border-top-color: var(--dm-border);
+}
+
+[data-theme="dark"] .app-media img {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .5);
+}
+
+[data-theme="dark"] .app-desc {
+  color: var(--dm-text);
+}
+
+[data-theme="dark"] .app-tagline {
+  color: #c9cfd6;
+}
+
+[data-theme="dark"] .app-hood {
+  color: var(--dm-muted);
+}
+
+[data-theme="dark"] .app-name .app-year {
+  color: #7d858e;
+}
+
+[data-theme="dark"] .app-status-live {
+  color: #6fd08c;
+  background: rgba(30, 142, 62, .2);
+}
+
+[data-theme="dark"] .app-status-off {
+  color: var(--dm-muted);
+  background: rgba(255, 255, 255, .08);
+}
+
+[data-theme="dark"] .app-status-dl {
+  color: var(--dm-link);
+  background: rgba(11, 142, 212, .18);
+}
+
+[data-theme="dark"] .app-note {
+  color: #f1dc9a;
+  background: rgba(244, 180, 0, .12);
+}

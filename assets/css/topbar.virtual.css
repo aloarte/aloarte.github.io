@@ -121,7 +121,9 @@ text-xs {
   bottom: -24px;
   margin: auto;
   padding: 10px 24px;
-  width: 140px;
+  width: max-content;
+  min-width: 140px;
+  white-space: nowrap;
   box-shadow: none;
 }
 
