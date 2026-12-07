@@ -215,3 +215,8 @@
   color: #f1dc9a;
   background: rgba(244, 180, 0, .12);
 }
+
+[data-theme="dark"] .unpublished-banner {
+  color: #f1dc9a;
+  background: #2b2614;
+}

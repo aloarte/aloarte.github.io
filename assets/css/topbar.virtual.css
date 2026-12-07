@@ -1064,3 +1064,33 @@ text-xs {
 .thesis-link {
   margin-top: 10px;
 }
+
+/* Unpublished apps: small warning banner over the project image */
+.project-image-wrap {
+  position: relative;
+}
+
+.project-image-wrap .project-image {
+  display: block;
+}
+
+.unpublished-banner {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  font-size: .78rem;
+  font-weight: 500;
+  color: #5f5320;
+  background: #fff8e1;
+  border-left: 4px solid #f4b400;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+}
+
+.unpublished-banner .ti-alert {
+  color: #e0a100;
+}
