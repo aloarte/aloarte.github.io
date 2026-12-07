@@ -1055,3 +1055,8 @@ text-xs {
   background-color: #04527d !important;
   box-shadow: 0 0 0 2px rgba(4, 82, 125, .25);
 }
+
+/* Link to the Bachelor's thesis (education timeline) */
+.thesis-link {
+  margin-top: 10px;
+}

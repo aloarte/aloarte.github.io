@@ -126,7 +126,8 @@
       "the-skintker-android-application-and-the": "La aplicación Android Skintker y la API Skintkvault estuvieron desplegadas en producción durante más de un año. Como formaban parte de mi propio proceso de aprendizaje y mantenerlas en producción tenía un coste económico, decidí <b>apagar ambos proyectos en producción</b>.",
       "as-a-result-the-application-also": "Como resultado, la aplicación tampoco está disponible en la Play Store. En el futuro puede que vuelva a plantearme publicarla.",
       "tech-explorer-title": "Todas las tecnologías de este portfolio",
-      "tech-explorer-hint": "Haz clic en una o varias para resaltar dónde las he usado en mi experiencia y mis proyectos."
+      "tech-explorer-hint": "Haz clic en una o varias para resaltar dónde las he usado en mi experiencia y mis proyectos.",
+      "read-my-bachelor-s-thesis": "Ver mi Trabajo de Fin de Grado"
   };
 
   var DICTIONARIES = { es: ES };
