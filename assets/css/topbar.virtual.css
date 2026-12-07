@@ -828,3 +828,40 @@ text-xs {
 #skills .card-body p {
   min-height: 6em;
 }
+
+/* Buttons with an icon (Google Play / Github) */
+.btn-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-icon-link .btn-icon {
+  width: 16px;
+  height: 16px;
+  font-size: 16px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+/* Home navbar on small screens (collapsed menu) */
+@media (max-width: 991px) {
+  .page-home .navbar {
+    background-color: #343a40;
+  }
+
+  .page-home .navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, .4);
+  }
+
+  .page-home .navbar .navbar-collapse {
+    padding: 8px 0 12px;
+  }
+
+  .page-home .navbar .button-gh {
+    margin-left: 0;
+    margin-top: 10px;
+    align-self: flex-start;
+  }
+}

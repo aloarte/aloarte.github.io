@@ -1,0 +1,223 @@
+/* ===== Apps on Google Play page ===== */
+
+.page-playstore {
+  padding-top: 60px;
+  padding-bottom: 40px;
+}
+
+/* Hero */
+.playstore-hero {
+  max-width: 760px;
+  margin: 0 auto 70px;
+}
+
+.playstore-hero-logo {
+  width: 56px;
+  height: auto;
+  margin-bottom: 18px;
+}
+
+.playstore-hero h1 {
+  margin-bottom: 14px;
+}
+
+.playstore-hero-sub {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 36px;
+}
+
+.playstore-stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.playstore-stats .stat {
+  flex: 1 1 180px;
+  max-width: 230px;
+  padding: 18px 16px;
+  border-radius: 16px;
+  background: #f4f8fb;
+  border: 1px solid #e3edf5;
+}
+
+.playstore-stats .stat-value {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #0b8ed4;
+}
+
+.playstore-stats .stat-label {
+  display: block;
+  margin-top: 4px;
+  font-size: .9rem;
+  color: #6c757d;
+}
+
+/* App showcase */
+.app-showcase {
+  padding: 50px 0;
+  border-top: 1px solid #eef1f4;
+}
+
+.app-media {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.app-media img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+.app-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.app-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 12px;
+  border-radius: 9999px;
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+.app-status .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.app-status-live {
+  color: #1e8e3e;
+  background: #e6f4ea;
+}
+
+.app-status-off {
+  color: #6c757d;
+  background: #eef0f2;
+}
+
+.app-status-dl {
+  color: #0b8ed4;
+  background: #e5f3fb;
+}
+
+.app-name {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.app-name .app-year {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #9aa3ab;
+  vertical-align: middle;
+}
+
+.app-tagline {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #3d4852;
+  margin-bottom: 14px;
+  padding-left: 12px;
+  border-left: 3px solid #0b8ed4;
+}
+
+.app-desc,
+.app-hood {
+  color: #212529;
+  margin-bottom: 12px;
+}
+
+.app-hood {
+  font-size: .9rem;
+  color: #5f6870;
+}
+
+.app-chips {
+  flex-wrap: wrap;
+  column-gap: 4px;
+  row-gap: 6px;
+  margin: 16px 0 18px;
+}
+
+.app-chips .bg-technology {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.app-note {
+  font-size: .85rem;
+  color: #5f5320;
+  background: #fff8e1;
+  border-left: 4px solid #f4b400;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+}
+
+.app-note .ti-info-alt {
+  color: #e0a100;
+  margin-right: 2px;
+}
+
+.app-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.app-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 22px;
+  padding-right: 22px;
+}
+
+.app-btn .btn-icon {
+  width: 16px;
+  height: 16px;
+  font-size: 16px;
+  line-height: 1;
+}
+
+@media (max-width: 991px) {
+  .app-showcase {
+    padding: 36px 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .playstore-stats {
+    gap: 8px;
+  }
+
+  .playstore-stats .stat {
+    flex: 1 1 0;
+    padding: 12px 6px;
+  }
+
+  .playstore-stats .stat-value {
+    font-size: 1.4rem;
+  }
+
+  .playstore-stats .stat-label {
+    font-size: .72rem;
+  }
+}
