@@ -994,3 +994,58 @@ text-xs {
 .gray-background .navbar-nav {
   margin-left: 0 !important;
 }
+
+/* Technology explorer (below the technical skills) */
+.tech-explorer {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.tech-explorer-title {
+  margin-bottom: 6px;
+}
+
+.tech-explorer-hint {
+  text-align: center !important;
+  color: #6c757d;
+  margin-bottom: 16px;
+}
+
+.tech-explorer-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.tech-filter {
+  border: 0;
+  cursor: pointer;
+  align-items: center;
+  font-size: .75rem;
+  padding-top: 5px !important;
+  padding-bottom: 5px !important;
+  margin-right: 0;
+  transition: background-color .2s ease, box-shadow .2s ease;
+}
+
+.tech-filter:focus {
+  outline: none;
+}
+
+.tech-filter:focus-visible {
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #0b8ed4;
+}
+
+.tech-filter:hover {
+  background-color: #097bb8;
+}
+
+/* Highlighted technology: same chip, darker blue, everywhere on the page */
+.bg-technology.tech-highlight {
+  background-color: #04527d !important;
+  box-shadow: 0 0 0 2px rgba(4, 82, 125, .25);
+}
